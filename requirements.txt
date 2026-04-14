@@ -1,0 +1,8 @@
+fastapi
+SQLAlchemy
+psycopg2-binary
+pytest
+httpx
+python-dotenv
+uvicorn
+email-validator
